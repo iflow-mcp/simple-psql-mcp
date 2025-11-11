@@ -1,5 +1,5 @@
 [project]
-name = "simple-psql-mcp"
+name = "iflow-mcp_simple-psql-mcp"
 version = "1.0.0"
 description = "A PostgreSQL MCP server project"
 readme = "README.md"
